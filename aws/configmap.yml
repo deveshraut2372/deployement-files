@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: configmap
+data:
+  restaurantdb_url: jdbc:mysql://mysql-db-instance.cns4ws2sqhqc.eu-west-2.rds.amazonaws.com/restaurant
+  foodcataloguedb_url: jdbc:mysql://mysql-db-instance.cns4ws2sqhqc.eu-west-2.rds.amazonaws.com/foodcatalog
+  userdb_url: jdbc:mysql://mysql-db-instance.cns4ws2sqhqc.eu-west-2.rds.amazonaws.com/user
+  orderdb_url: mongodb+srv://admin:devesh11111@atlas-cluster.ibbcuhd.mongodb.net/orderdb?retryWrites=true&w=majority
+  eureka_service_address: http://eureka-0.eureka-service:8761/eureka
